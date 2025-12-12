@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+</head>
+<style>
+    body{
+        background-color: white;
+        margin: 30px;
+    }
+    .formulario{
+        background-color: gray;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 800px;
+        height: 1100px;
+        margin: 0 auto;
+        border-radius: 7%;
+    }
+    .titulo{
+        font-size: 45px;
+        font-family: sans-serif;
+    }
+    .campo1{
+        width: 400px; 
+        height: 35px; 
+        padding: 10px 15px;
+        font-size: 16px;
+        border-radius: 10px;
+        transition: all 0.3s ease;
+    }
+    .campo2{
+        width: 400px; 
+        height: 80px; 
+        padding: 10px 15px;
+        font-size: 16px;
+        border-radius: 10px;
+        transition: all 0.3s ease;
+    }
+    .campo3{
+        width: 400px; 
+        height: 100px; 
+        padding: 10px 15px;
+        font-size: 16px;
+        border-radius: 10px;
+        transition: all 0.3s ease;
+    }
+    .botao1{
+        background-color: green;
+        border-radius: 10px;
+        width: 100px;
+        height: 30px;
+        transition: all 0.3s ease;
+    }
+    .botao2{
+        background-color: red;
+        border-radius: 10px;
+        width: 100px;
+        height: 30px;
+        transition: all 0.3s ease;
+    }
+    .texto{
+        border-radius: 7px;
+        border-color: gray;
+        transition: all 0.3s ease;
+    }
+</style>
+<body>
+    <div class="formulario">
+        <form id="Cadastro">
+            <h1 class="titulo">Contato</h1> <br>
+                <b>Nome:</b>
+                <input type="text" placeholder="digite seu nome" class="texto" required>
+                <br> <br> <b>Sobrenome:</b>
+                <input type="text" placeholder="digite seu sobrenome" class="texto" required>
+                <br> <br> <b>Email:</b>
+                <input type="email" placeholder="digite seu email:" class="texto" required>
+                <br> <br> <b>Telefone:</b>
+                <input type="tel" placeholder="digite seu telefone" class="texto" required>
+                <br> <br> <b>Empresa:</b>
+                <input type="text" placeholder="digite sua empresa" class="texto">
+                <br> <br> <b>CPF/CNPJ:</b>
+                <input type="text" placeholder="digite seu CPF/CNPJ" class="texto">
+
+                <br> <br> <b>Urgência de Solicitação:</b><br>
+                <input type="radio" name="nome">Baixa
+                <input type="radio" name="nome">Media
+                <input type="radio" name="nome">Alta
+
+                <br> <br> <b>Data de Retorno Desejada:</b>
+                <input type="date">
+
+                <br> <br> <b>Orçamento Disponivel:</b> <br> <br>
+                <textarea class="campo1"></textarea>
+
+                <br> <br> <b>Categoria do Contato:</b> <br>
+                <input type="checkbox" name="nome">Trabalho
+                <input type="checkbox" name="nome">Contratação
+                <input type="checkbox" name="nome">Duvidas            
+                <input type="checkbox" name="nome">Suporte               
+                <input type="checkbox" name="nome">Outros
+
+                <br> <br> <b>Como Conheceu meu Trabalho?</b> <br><br>
+                <textarea class="campo2"></textarea>
+
+                <br> <br> <b>Mensagem:</b> <br><br>
+                <textarea class="campo3"></textarea>
+
+                <br><br><br><br>
+
+                <button type="submit" class="botao1">Confirmar</button>
+                <button type="submit" class="botao2">Cancelar</button>
+
+        </form>
+    </div>
+</body>
+</html>
